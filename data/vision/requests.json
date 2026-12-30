@@ -1,0 +1,499 @@
+[
+ {
+  "flight": "F1",
+  "kind": "scene",
+  "t": 5.04,
+  "image": "F1_scene_0005.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F1",
+  "kind": "scene",
+  "t": 20.16,
+  "image": "F1_scene_0020.2.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F1",
+  "kind": "vehicle",
+  "t": 6.72,
+  "t0": 4.8,
+  "t1": 8.16,
+  "box": [
+   248,
+   18,
+   425,
+   350
+  ],
+  "track": "F1-002",
+  "image": "F1_vehicle_0006.7_F1-002.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F1",
+  "kind": "vehicle",
+  "t": 16.56,
+  "t0": 14.64,
+  "t1": 18.0,
+  "box": [
+   77,
+   71,
+   264,
+   419
+  ],
+  "track": "F1-003",
+  "image": "F1_vehicle_0016.6_F1-003.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F1",
+  "kind": "vehicle",
+  "t": 16.8,
+  "t0": 15.36,
+  "t1": 18.96,
+  "box": [
+   308,
+   104,
+   476,
+   368
+  ],
+  "track": "F1-004",
+  "image": "F1_vehicle_0016.8_F1-004.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F1",
+  "kind": "vehicle",
+  "t": 26.4,
+  "t0": 25.68,
+  "t1": 27.6,
+  "box": [
+   136,
+   20,
+   316,
+   309
+  ],
+  "track": "F1-006",
+  "image": "F1_vehicle_0026.4_F1-006.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "scene",
+  "t": 5.0,
+  "image": "F2_scene_0005.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "scene",
+  "t": 20.0,
+  "image": "F2_scene_0020.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "scene",
+  "t": 35.0,
+  "image": "F2_scene_0035.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "scene",
+  "t": 50.0,
+  "image": "F2_scene_0050.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "person",
+  "t": 3.5,
+  "t0": 1.25,
+  "t1": 7.0,
+  "box": [
+   557,
+   222,
+   612,
+   322
+  ],
+  "track": "F2-001",
+  "image": "F2_person_0003.5_F2-001.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "vehicle",
+  "t": 17.25,
+  "t0": 14.75,
+  "t1": 19.25,
+  "box": [
+   40,
+   113,
+   221,
+   271
+  ],
+  "track": "F2-002",
+  "image": "F2_vehicle_0017.2_F2-002.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "person",
+  "t": 28.0,
+  "t0": 26.25,
+  "t1": 29.0,
+  "box": [
+   662,
+   24,
+   698,
+   92
+  ],
+  "track": "F2-004",
+  "image": "F2_person_0028.0_F2-004.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "person",
+  "t": 42.25,
+  "t0": 40.5,
+  "t1": 45.75,
+  "box": [
+   104,
+   32,
+   147,
+   108
+  ],
+  "track": "F2-005",
+  "image": "F2_person_0042.2_F2-005.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "vehicle",
+  "t": 45.5,
+  "t0": 44.0,
+  "t1": 49.25,
+  "box": [
+   105,
+   194,
+   286,
+   425
+  ],
+  "track": "F2-006",
+  "image": "F2_vehicle_0045.5_F2-006.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F2",
+  "kind": "person",
+  "t": 48.5,
+  "t0": 45.5,
+  "t1": 49.25,
+  "box": [
+   686,
+   25,
+   723,
+   92
+  ],
+  "track": "F2-007",
+  "image": "F2_person_0048.5_F2-007.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F3",
+  "kind": "alert",
+  "t": 1.6,
+  "rule": "after_hours_presence",
+  "title": "People in Courts after hours",
+  "reason": "Courts closes at 22:00; person tracked for 1.6 s at 22:12.",
+  "image": "F3_alert_0001.6_after_hours_presence.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F3",
+  "kind": "scene",
+  "t": 5.07,
+  "image": "F3_scene_0005.1.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F3",
+  "kind": "scene",
+  "t": 20.0,
+  "image": "F3_scene_0020.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F3",
+  "kind": "alert",
+  "t": 23.6,
+  "rule": "static_heat_source",
+  "title": "Unmoving heat source, Courts: check",
+  "reason": "Stayed within 1.5 m for 20 s at 22:12. Never seen moving, so it may be a lamp or fixture and not a person.",
+  "image": "F3_alert_0023.6_static_heat_source.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F3",
+  "kind": "alert",
+  "t": 28.67,
+  "rule": "loitering",
+  "title": "Person loitering, Courts",
+  "reason": "Stayed within 2.1 m for 20 s at 22:12. Had moved 3.6 m earlier, so probably not a fixture.",
+  "image": "F3_alert_0028.7_loitering.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F4",
+  "kind": "scene",
+  "t": 5.07,
+  "image": "F4_scene_0005.1.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F4",
+  "kind": "scene",
+  "t": 20.0,
+  "image": "F4_scene_0020.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F5",
+  "kind": "scene",
+  "t": 5.07,
+  "image": "F5_scene_0005.1.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F5",
+  "kind": "scene",
+  "t": 20.0,
+  "image": "F5_scene_0020.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 1.6,
+  "rule": "after_hours_presence",
+  "title": "People in Sports field after hours",
+  "reason": "Sports field closes at 22:00; person tracked for 1.6 s at 00:06.",
+  "image": "F6_alert_0001.6_after_hours_presence.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "scene",
+  "t": 5.07,
+  "image": "F6_scene_0005.1.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 20.0,
+  "rule": "static_heat_source",
+  "title": "Unmoving heat source, Sports field: check",
+  "reason": "Stayed within 0.6 m for 20 s at 00:06. Never seen moving, so it may be a lamp or fixture and not a person.",
+  "image": "F6_alert_0020.0_static_heat_source.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "scene",
+  "t": 20.0,
+  "image": "F6_scene_0020.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 20.4,
+  "rule": "static_heat_source",
+  "title": "Unmoving heat source, Sports field: check",
+  "reason": "Stayed within 0.8 m for 20 s at 00:06. Never seen moving, so it may be a lamp or fixture and not a person.",
+  "image": "F6_alert_0020.4_static_heat_source.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "scene",
+  "t": 35.07,
+  "image": "F6_scene_0035.1.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 36.93,
+  "rule": "static_heat_source",
+  "title": "Unmoving heat source, Sports field: check",
+  "reason": "Stayed within 1.4 m for 20 s at 00:06. Never seen moving, so it may be a lamp or fixture and not a person.",
+  "image": "F6_alert_0036.9_static_heat_source.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 49.07,
+  "rule": "loitering",
+  "title": "Person loitering, Sports field",
+  "reason": "Stayed within 1.2 m for 20 s at 00:06. Had moved 7.3 m earlier, so probably not a fixture.",
+  "image": "F6_alert_0049.1_loitering.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "scene",
+  "t": 50.0,
+  "image": "F6_scene_0050.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 56.0,
+  "rule": "static_heat_source",
+  "title": "Unmoving heat source, Sports field: check",
+  "reason": "Stayed within 1.2 m for 20 s at 00:06. Never seen moving, so it may be a lamp or fixture and not a person.",
+  "image": "F6_alert_0056.0_static_heat_source.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "scene",
+  "t": 65.07,
+  "image": "F6_scene_0065.1.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 67.6,
+  "rule": "loitering",
+  "title": "Person loitering, Sports field",
+  "reason": "Stayed within 3.2 m for 20 s at 00:07. Had moved 5.9 m earlier, so probably not a fixture.",
+  "image": "F6_alert_0067.6_loitering.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "scene",
+  "t": 80.0,
+  "image": "F6_scene_0080.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "scene",
+  "t": 95.07,
+  "image": "F6_scene_0095.1.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 99.87,
+  "rule": "static_heat_source",
+  "title": "Unmoving heat source, Sports field: check",
+  "reason": "Stayed within 1.8 m for 20 s at 00:07. Never seen moving, so it may be a lamp or fixture and not a person.",
+  "image": "F6_alert_0099.9_static_heat_source.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 104.27,
+  "rule": "loitering",
+  "title": "Person loitering, Sports field",
+  "reason": "Stayed within 2.3 m for 20 s at 00:07. Had moved 6.4 m earlier, so probably not a fixture.",
+  "image": "F6_alert_0104.3_loitering.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 105.33,
+  "rule": "loitering",
+  "title": "Person loitering, Sports field",
+  "reason": "Stayed within 2.7 m for 20 s at 00:07. Had moved 3.4 m earlier, so probably not a fixture.",
+  "image": "F6_alert_0105.3_loitering.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 106.27,
+  "rule": "loitering",
+  "title": "Person loitering, Sports field",
+  "reason": "Stayed within 2.9 m for 20 s at 00:07. Had moved 4.1 m earlier, so probably not a fixture.",
+  "image": "F6_alert_0106.3_loitering.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "scene",
+  "t": 110.0,
+  "image": "F6_scene_0110.0.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 112.53,
+  "rule": "loitering",
+  "title": "Person loitering, Sports field",
+  "reason": "Stayed within 3.5 m for 20 s at 00:07. Had moved 24.5 m earlier, so probably not a fixture.",
+  "image": "F6_alert_0112.5_loitering.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 114.67,
+  "rule": "static_heat_source",
+  "title": "Unmoving heat source, Sports field: check",
+  "reason": "Stayed within 0.9 m for 20 s at 00:07. Never seen moving, so it may be a lamp or fixture and not a person.",
+  "image": "F6_alert_0114.7_static_heat_source.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 121.47,
+  "rule": "loitering",
+  "title": "Person loitering, Sports field",
+  "reason": "Stayed within 3.1 m for 20 s at 00:08. Had moved 13.2 m earlier, so probably not a fixture.",
+  "image": "F6_alert_0121.5_loitering.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 121.87,
+  "rule": "static_heat_source",
+  "title": "Unmoving heat source, Sports field: check",
+  "reason": "Stayed within 0.7 m for 20 s at 00:08. Never seen moving, so it may be a lamp or fixture and not a person.",
+  "image": "F6_alert_0121.9_static_heat_source.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "scene",
+  "t": 125.07,
+  "image": "F6_scene_0125.1.jpg",
+  "answered": true
+ },
+ {
+  "flight": "F6",
+  "kind": "alert",
+  "t": 134.8,
+  "rule": "loitering",
+  "title": "Person loitering, Sports field",
+  "reason": "Stayed within 3.0 m for 20 s at 00:08. Had moved 7.8 m earlier, so probably not a fixture.",
+  "image": "F6_alert_0134.8_loitering.jpg",
+  "answered": true
+ }
+]

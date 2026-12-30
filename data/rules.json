@@ -1,0 +1,10 @@
+{
+  "after_hours_presence": {"severity": "high",   "min_seconds": 1.5, "zones_with_access": "restricted_after_hours"},
+  "loitering":            {"severity": "high",   "min_seconds": 20, "max_radius_m": 2.0, "merge_within_m": 10},
+  "static_heat_source":   {"severity": "low",    "never_moved_m": 2.0},
+  "vehicle_near_person":  {"severity": "medium", "max_distance_m": 7.0, "min_vehicle_speed_mps": 1.0, "min_seconds": 0.5},
+  "repeat_visit":         {"severity": "info",   "min_visits": 2},
+  "altitude_limit":       {"severity": "medium", "max_altitude_m": 121.0, "min_seconds": 1.0},
+  "low_battery":          {"severity": "high",   "min_percent": 25},
+  "telemetry_lost":       {"severity": "high",   "max_gap_seconds": 1.0}
+}

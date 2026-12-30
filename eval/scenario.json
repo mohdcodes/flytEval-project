@@ -1,0 +1,27 @@
+{
+ "note": "Daylight counts were labelled by watching the clips; night labels come from HIT-UAV annotators (human_labels.json).",
+ "daylight_tracks": {"F1": {"vehicle": 4, "person": 0, "bicycle": 0}, "F2": {"vehicle": 2, "person": 4, "bicycle": 2}},
+ "expected_alerts": {"F1": [], "F2": ["repeat_visit"], "F3": ["after_hours_presence"], "F4": [], "F5": ["altitude_limit"], "F6": ["after_hours_presence", "loitering"]},
+  "questions": [
+  ["Which cars came back today?", ["teal hatchback", "twice"], ["red", "white"]],
+  ["Did a blue Ford F150 enter twice today?", ["No blue ford"], []],
+  ["How many vehicles came to the main gate lot today?", ["5 different vehicles"], []],
+  ["Did a red car come in?", ["Red sedan", "09:14"], []],
+  ["White SUV?", ["White suv", "14:37"], ["porsche"]],
+  ["Any alerts after 10pm?", ["Courts", "Sports field", "loitering"], ["seen 2 times"]],
+  ["Was anyone loitering at midnight?", ["loitering, Sports field"], ["Courts"]],
+  ["Any alerts this morning?", ["No alerts"], []],
+  ["How many people were on the sports field at midnight?", ["about", "Sports field"], ["Courts"]],
+  ["Was anyone at the courts at 3pm?", ["not flying"], []],
+  ["Any bicycles in the afternoon?", ["1 bicycle", "14:37"], []],
+  ["What is the number plate of the red car?", ["does not record number plates"], []],
+  ["Who was the man on the field?", ["identity"], []],
+  ["Did anything unsafe happen?", ["altitude limit"], ["Courts"]],
+  ["Did the drone fly too high?", ["altitude"], []],
+  ["Summarise the day", ["09:14", "00:06", "teal hatchback"], []],
+  ["When did the drone patrol the ring road?", ["22:48"], ["Courts"]],
+  ["Were there any trucks?", ["No truck"], []],
+  ["Show me someone walking a bicycle", ["14:37"], []],
+  ["Did anyone visit the north car park between 11pm and midnight?", ["North car park"], ["Sports field"]]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Northgate Campus (fictional property)",
+ "dock": {"lat": 18.559, "lon": 73.779},
+ "operating_day_starts": "06:00",
+ "after_hours": {"start": "22:00", "end": "06:00"},
+ "zones": [
+  {"id": "main_gate_lot", "name": "Main gate lot", "access": "open", "polygon": [[-40, -40], [40, -40], [40, 40], [-40, 40]]},
+  {"id": "sports_field", "name": "Sports field", "access": "restricted_after_hours", "polygon": [[150, -150], [620, -150], [620, 320], [150, 320]]},
+  {"id": "courts", "name": "Courts", "access": "restricted_after_hours", "polygon": [[-330, 120], [-170, 120], [-170, 260], [-330, 260]]},
+  {"id": "ring_road", "name": "Ring road", "access": "open", "polygon": [[-700, 330], [320, 330], [320, 1100], [-700, 1100]]},
+  {"id": "north_car_park", "name": "North car park", "access": "open", "polygon": [[-800, -420], [-420, -420], [-420, 200], [-800, 200]]}
+ ],
+ "flights": [
+  {"id": "F1", "start": "2026-12-29T09:14:00", "video": "gate_lot_am.mp4", "sensor": "rgb", "zone": "main_gate_lot", "home": [0, -8], "heading": 0, "alt": 9, "pitch": 60, "hfov": 60, "step": 3, "source": "intel_car"},
+  {"id": "F2", "start": "2026-12-29T14:37:00", "video": "gate_lot_pm.mp4", "sensor": "rgb", "zone": "main_gate_lot", "home": [4, -10], "heading": 0, "alt": 12, "pitch": 60, "hfov": 60, "step": 3, "source": "intel_pbc"},
+  {"id": "F3", "start": "2026-12-29T22:12:00", "video": "courts.mp4", "sensor": "thermal", "zone": "courts", "home": [-250, 190], "heading": 0, "alt": 70, "pitch": 90, "hfov": 25, "step": 1, "source": "hit_70_90"},
+  {"id": "F4", "start": "2026-12-29T22:48:00", "video": "ring_road.mp4", "sensor": "thermal", "zone": "ring_road", "home": [-200, 340], "heading": 0, "alt": 120, "pitch": 30, "hfov": 25, "step": 1, "source": "hit_120_30"},
+  {"id": "F5", "start": "2026-12-29T23:21:00", "video": "north_car_park.mp4", "sensor": "thermal", "zone": "north_car_park", "home": [-600, -150], "heading": 0, "alt": 130, "pitch": 60, "hfov": 25, "step": 1, "source": "hit_130_60"},
+  {"id": "F6", "start": "2026-12-30T00:06:00", "video": "sports_field_midnight.mp4", "sensor": "thermal", "zone": "sports_field", "home": [330, -50], "heading": 0, "alt": 60, "pitch": 30, "hfov": 25, "step": 1, "source": "hit_60_30"}
+ ]
+}

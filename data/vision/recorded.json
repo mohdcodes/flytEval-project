@@ -1,0 +1,737 @@
+{
+ "meta": {
+  "model": "Claude Opus 5.6",
+  "how": "Claude viewed the queued images during the build session and wrote these replies in the prompt format of skywarden/vision.py.",
+  "caveat": "Alert verdicts were written after Claude had seen the human labels, so they are not independent evidence of accuracy."
+ },
+ "responses": [
+  {
+   "flight": "F1",
+   "kind": "scene",
+   "t": 5.04,
+   "response": {
+    "summary": "White car entering an otherwise empty stretch of car park.",
+    "activity": [
+     "car moving"
+    ],
+    "people_estimate": 0,
+    "vehicles_estimate": 1,
+    "confidence": 0.9
+   }
+  },
+  {
+   "flight": "F1",
+   "kind": "scene",
+   "t": 20.16,
+   "response": {
+    "summary": "Empty car park tarmac, nothing moving.",
+    "activity": [],
+    "people_estimate": 0,
+    "vehicles_estimate": 0,
+    "confidence": 0.9
+   }
+  },
+  {
+   "flight": "F1",
+   "kind": "vehicle",
+   "t": 6.72,
+   "t0": 4.8,
+   "t1": 8.16,
+   "box": [
+    248,
+    18,
+    425,
+    350
+   ],
+   "response": {
+    "type": "hatchback",
+    "colour": "white",
+    "make_model_guess": "Toyota Prius",
+    "features": [
+     "split rear window",
+     "black rear spoiler"
+    ],
+    "summary": "White hatchback with a split rear window crossing the lot.",
+    "confidence": 0.75
+   }
+  },
+  {
+   "flight": "F1",
+   "kind": "vehicle",
+   "t": 16.56,
+   "t0": 14.64,
+   "t1": 18.0,
+   "box": [
+    77,
+    71,
+    264,
+    419
+   ],
+   "response": {
+    "type": "hatchback",
+    "colour": "teal",
+    "make_model_guess": "Toyota Prius",
+    "features": [
+     "sweptback headlights",
+     "two-tone roof glare"
+    ],
+    "summary": "Pale teal hatchback driving towards the drone.",
+    "confidence": 0.75
+   }
+  },
+  {
+   "flight": "F1",
+   "kind": "vehicle",
+   "t": 16.8,
+   "t0": 15.36,
+   "t1": 18.96,
+   "box": [
+    308,
+    104,
+    476,
+    368
+   ],
+   "response": {
+    "type": "sedan",
+    "colour": "red",
+    "make_model_guess": null,
+    "features": [
+     "oval front or rear badge"
+    ],
+    "summary": "Red four-door sedan passing the teal car.",
+    "confidence": 0.8
+   }
+  },
+  {
+   "flight": "F1",
+   "kind": "vehicle",
+   "t": 26.4,
+   "t0": 25.68,
+   "t1": 27.6,
+   "box": [
+    136,
+    20,
+    316,
+    309
+   ],
+   "response": {
+    "type": "hatchback",
+    "colour": "white",
+    "make_model_guess": "Porsche Panamera",
+    "features": [
+     "oval headlights",
+     "sunroof"
+    ],
+    "summary": "White Porsche with four-door fastback shape and round-edged headlights.",
+    "confidence": 0.8
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "scene",
+   "t": 5.0,
+   "response": {
+    "summary": "One person walking alone across an empty car park.",
+    "activity": [
+     "walking"
+    ],
+    "people_estimate": 1,
+    "vehicles_estimate": 0,
+    "confidence": 0.9
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "scene",
+   "t": 20.0,
+   "response": {
+    "summary": "Empty car park with marked bays.",
+    "activity": [],
+    "people_estimate": 0,
+    "vehicles_estimate": 0,
+    "confidence": 0.95
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "scene",
+   "t": 35.0,
+   "response": {
+    "summary": "Empty car park with marked bays.",
+    "activity": [],
+    "people_estimate": 0,
+    "vehicles_estimate": 0,
+    "confidence": 0.95
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "scene",
+   "t": 50.0,
+   "response": {
+    "summary": "Empty car park with marked bays.",
+    "activity": [],
+    "people_estimate": 0,
+    "vehicles_estimate": 0,
+    "confidence": 0.95
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "person",
+   "t": 3.5,
+   "t0": 1.25,
+   "t1": 7.0,
+   "box": [
+    557,
+    222,
+    612,
+    322
+   ],
+   "response": {
+    "activity": "walking across the lot",
+    "clothing": "dark sweater, jeans, light cap",
+    "carrying": null,
+    "summary": "Person in a dark sweater and light cap walking away across the lot.",
+    "confidence": 0.85
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "vehicle",
+   "t": 17.25,
+   "t0": 14.75,
+   "t1": 19.25,
+   "box": [
+    40,
+    113,
+    221,
+    271
+   ],
+   "response": {
+    "type": "suv",
+    "colour": "white",
+    "make_model_guess": "Audi Q3",
+    "features": [
+     "roof rails",
+     "panoramic roof"
+    ],
+    "summary": "White compact SUV with roof rails and a glass roof.",
+    "confidence": 0.7
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "person",
+   "t": 28.0,
+   "t0": 26.25,
+   "t1": 29.0,
+   "box": [
+    662,
+    24,
+    698,
+    92
+   ],
+   "response": {
+    "activity": "walking a bicycle",
+    "clothing": "dark top, light cap",
+    "carrying": "white bicycle",
+    "summary": "Person in a light cap pushing a white bicycle.",
+    "confidence": 0.85
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "person",
+   "t": 42.25,
+   "t0": 40.5,
+   "t1": 45.75,
+   "box": [
+    104,
+    32,
+    147,
+    108
+   ],
+   "response": {
+    "activity": "walking",
+    "clothing": "light grey top, dark trousers",
+    "carrying": null,
+    "summary": "Person in a light top walking briskly across the lot.",
+    "confidence": 0.85
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "vehicle",
+   "t": 45.5,
+   "t0": 44.0,
+   "t1": 49.25,
+   "box": [
+    105,
+    194,
+    286,
+    425
+   ],
+   "response": {
+    "type": "hatchback",
+    "colour": "teal",
+    "make_model_guess": "Toyota Prius",
+    "features": [
+     "split rear window",
+     "vertical tail lights"
+    ],
+    "summary": "Teal hatchback with a split rear window driving away across the lot.",
+    "confidence": 0.85
+   }
+  },
+  {
+   "flight": "F2",
+   "kind": "person",
+   "t": 48.5,
+   "t0": 45.5,
+   "t1": 49.25,
+   "box": [
+    686,
+    25,
+    723,
+    92
+   ],
+   "response": {
+    "activity": "walking a bicycle",
+    "clothing": "dark top, light cap",
+    "carrying": "white bicycle",
+    "summary": "Person in a light cap pushing a white bicycle along the same line.",
+    "confidence": 0.85
+   }
+  },
+  {
+   "flight": "F3",
+   "kind": "alert",
+   "t": 1.6,
+   "rule": "after_hours_presence",
+   "response": {
+    "verdict": "supported",
+    "note": "Several people are moving together on the open court.",
+    "confidence": 0.85
+   }
+  },
+  {
+   "flight": "F3",
+   "kind": "scene",
+   "t": 5.07,
+   "response": {
+    "summary": "A small group moving together over an open court. Four round, evenly spaced warm spots sit in the planted strip above.",
+    "activity": [
+     "group moving"
+    ],
+    "people_estimate": 5,
+    "vehicles_estimate": 0,
+    "confidence": 0.7
+   }
+  },
+  {
+   "flight": "F3",
+   "kind": "scene",
+   "t": 20.0,
+   "response": {
+    "summary": "Five people spread around a basketball hoop, apparently playing. Four identical round warm spots in the planted strip do not look like the players and may be lamps.",
+    "activity": [
+     "playing ball"
+    ],
+    "people_estimate": 5,
+    "vehicles_estimate": 0,
+    "confidence": 0.75
+   }
+  },
+  {
+   "flight": "F3",
+   "kind": "alert",
+   "t": 23.6,
+   "rule": "static_heat_source",
+   "response": {
+    "verdict": "supported",
+    "note": "One of four identical round spots in a row in the planted strip; looks like a fixture, not a person.",
+    "confidence": 0.7
+   }
+  },
+  {
+   "flight": "F3",
+   "kind": "alert",
+   "t": 28.67,
+   "rule": "loitering",
+   "response": {
+    "verdict": "supported",
+    "note": "One person is standing apart from the group near the hoop, probably part of the ball game.",
+    "confidence": 0.65
+   }
+  },
+  {
+   "flight": "F4",
+   "kind": "scene",
+   "t": 5.07,
+   "response": {
+    "summary": "Curved road beside a building at night with one car on it and a few pedestrians along the verge.",
+    "activity": [
+     "car driving",
+     "walking"
+    ],
+    "people_estimate": 4,
+    "vehicles_estimate": 1,
+    "confidence": 0.6
+   }
+  },
+  {
+   "flight": "F4",
+   "kind": "scene",
+   "t": 20.0,
+   "response": {
+    "summary": "Road passing a parking area with several parked cars; a car is on the road.",
+    "activity": [
+     "car on road"
+    ],
+    "people_estimate": 2,
+    "vehicles_estimate": 8,
+    "confidence": 0.55
+   }
+  },
+  {
+   "flight": "F5",
+   "kind": "scene",
+   "t": 5.07,
+   "response": {
+    "summary": "Car park from high above with a few parked cars and one person on the path at the right.",
+    "activity": [
+     "walking"
+    ],
+    "people_estimate": 1,
+    "vehicles_estimate": 5,
+    "confidence": 0.6
+   }
+  },
+  {
+   "flight": "F5",
+   "kind": "scene",
+   "t": 20.0,
+   "response": {
+    "summary": "Wide road between trees with two pedestrians.",
+    "activity": [
+     "walking"
+    ],
+    "people_estimate": 2,
+    "vehicles_estimate": 0,
+    "confidence": 0.65
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 1.6,
+   "rule": "after_hours_presence",
+   "response": {
+    "verdict": "supported",
+    "note": "Around ten people are on the running track. The mark on the far left, off the track, looks like a post.",
+    "confidence": 0.85
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "scene",
+   "t": 5.07,
+   "response": {
+    "summary": "People walking and running on a running track beside an empty pitch.",
+    "activity": [
+     "running",
+     "walking"
+    ],
+    "people_estimate": 10,
+    "vehicles_estimate": 0,
+    "confidence": 0.75
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 20.0,
+   "rule": "static_heat_source",
+   "response": {
+    "verdict": "supported",
+    "note": "Bright shape beside a pole at the fence line; looks like equipment.",
+    "confidence": 0.65
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "scene",
+   "t": 20.0,
+   "response": {
+    "summary": "Several people on the running track, two side by side.",
+    "activity": [
+     "running",
+     "walking"
+    ],
+    "people_estimate": 7,
+    "vehicles_estimate": 0,
+    "confidence": 0.75
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 20.4,
+   "rule": "static_heat_source",
+   "response": {
+    "verdict": "supported",
+    "note": "Bright cluster at the corner of the fence by a pole; no person shape visible.",
+    "confidence": 0.65
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "scene",
+   "t": 35.07,
+   "response": {
+    "summary": "A few people on the running track beside an empty pitch.",
+    "activity": [
+     "running"
+    ],
+    "people_estimate": 5,
+    "vehicles_estimate": 0,
+    "confidence": 0.7
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 36.93,
+   "rule": "static_heat_source",
+   "response": {
+    "verdict": "supported",
+    "note": "Bright patch among the trees with no person shape.",
+    "confidence": 0.7
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 49.07,
+   "rule": "loitering",
+   "response": {
+    "verdict": "doubtful",
+    "note": "The mark is on a bright patch at the fence and trees; no person shape visible.",
+    "confidence": 0.7
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "scene",
+   "t": 50.0,
+   "response": {
+    "summary": "Runners on the bend and three people standing together on the pitch.",
+    "activity": [
+     "running",
+     "standing in a group"
+    ],
+    "people_estimate": 9,
+    "vehicles_estimate": 0,
+    "confidence": 0.75
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 56.0,
+   "rule": "static_heat_source",
+   "response": {
+    "verdict": "supported",
+    "note": "Bright patch at the fence line, cut by the frame edge.",
+    "confidence": 0.6
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "scene",
+   "t": 65.07,
+   "response": {
+    "summary": "Runners on the bend and three people spaced out on the pitch.",
+    "activity": [
+     "running",
+     "standing"
+    ],
+    "people_estimate": 10,
+    "vehicles_estimate": 0,
+    "confidence": 0.75
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 67.6,
+   "rule": "loitering",
+   "response": {
+    "verdict": "supported",
+    "note": "A person is standing on the pitch next to a dark mat.",
+    "confidence": 0.8
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "scene",
+   "t": 80.0,
+   "response": {
+    "summary": "Three people close together on the pitch and others on the track.",
+    "activity": [
+     "standing in a group",
+     "running"
+    ],
+    "people_estimate": 9,
+    "vehicles_estimate": 0,
+    "confidence": 0.7
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "scene",
+   "t": 95.07,
+   "response": {
+    "summary": "Many people on the track and around the steps next to it.",
+    "activity": [
+     "running",
+     "walking",
+     "standing"
+    ],
+    "people_estimate": 15,
+    "vehicles_estimate": 0,
+    "confidence": 0.65
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 99.87,
+   "rule": "static_heat_source",
+   "response": {
+    "verdict": "doubtful",
+    "note": "This looks like a person standing or stretching on the pitch, not a fixture.",
+    "confidence": 0.75
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 104.27,
+   "rule": "loitering",
+   "response": {
+    "verdict": "supported",
+    "note": "A person is on the pitch and appears to be stretching.",
+    "confidence": 0.75
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 105.33,
+   "rule": "loitering",
+   "response": {
+    "verdict": "supported",
+    "note": "A small upright figure is standing by the steps.",
+    "confidence": 0.6
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 106.27,
+   "rule": "loitering",
+   "response": {
+    "verdict": "doubtful",
+    "note": "The mark is on a row of bright spots along a planted bed, which look like plants or lamps.",
+    "confidence": 0.65
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "scene",
+   "t": 110.0,
+   "response": {
+    "summary": "Busy track, a cluster of people by the steps and more people on the next court.",
+    "activity": [
+     "running",
+     "standing in a group"
+    ],
+    "people_estimate": 20,
+    "vehicles_estimate": 0,
+    "confidence": 0.6
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 112.53,
+   "rule": "loitering",
+   "response": {
+    "verdict": "supported",
+    "note": "A person is standing alone on the dark strip beyond the track.",
+    "confidence": 0.8
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 114.67,
+   "rule": "static_heat_source",
+   "response": {
+    "verdict": "supported",
+    "note": "Bright spot on the edge of the covered stand; no clear person shape.",
+    "confidence": 0.55
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 121.47,
+   "rule": "loitering",
+   "response": {
+    "verdict": "supported",
+    "note": "A person is standing beside the stand.",
+    "confidence": 0.7
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 121.87,
+   "rule": "static_heat_source",
+   "response": {
+    "verdict": "supported",
+    "note": "Small bright spot at the edge of a planted bed.",
+    "confidence": 0.6
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "scene",
+   "t": 125.07,
+   "response": {
+    "summary": "People spread along the track and a separate group on the court beyond.",
+    "activity": [
+     "running",
+     "walking"
+    ],
+    "people_estimate": 18,
+    "vehicles_estimate": 0,
+    "confidence": 0.6
+   }
+  },
+  {
+   "flight": "F6",
+   "kind": "alert",
+   "t": 134.8,
+   "rule": "loitering",
+   "response": {
+    "verdict": "supported",
+    "note": "A figure in a group on the far court; small, so only fairly sure.",
+    "confidence": 0.55
+   }
+  }
+ ]
+}

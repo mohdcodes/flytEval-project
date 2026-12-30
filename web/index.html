@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Skywarden drone security analyst</title>
+<meta name="claude:search" content="Demo of a security analyst agent for a docked drone. Watch six patrol videos with tracked people and vehicles, see alerts, and chat with the analyst about the day. Two more tabs explain how it works and how well it does. Also: drone surveillance dashboard, aerial video search.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="#watch">Skywarden</a><nav role="tablist" aria-label="Sections"><a role="tab" href="#watch" id="t-watch">Watch</a><a role="tab" href="#how" id="t-how">How it works</a><a role="tab" href="#results" id="t-results">Results</a></nav><a class="rep" href="https://claude.ai/artifact/8osxBuMnjnAB7hp1fsiUVS">Full report</a></header>
+
+<main id="watch" class="view">
+ <section class="left"><h1>One day, six drone patrols</h1>
+  <div class="flights" id="flights" aria-label="Choose a patrol"></div>
+  <div class="stage"><video id="v" playsinline muted preload="auto"></video><canvas id="o"></canvas><p id="load">Loading video</p></div>
+  <div class="bar"><button id="play" type="button">Play</button><div class="scrub"><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in the video"><span id="ticks"></span></div><span id="clock"></span></div>
+  <p id="tel"></p>
+  <h2 id="ah">Alerts</h2><ul id="alerts"></ul>
+  <details id="more"><summary>Map and vehicle list</summary><div class="two"><section><h3>Where things are</h3><canvas id="map"></canvas></section><section><h3>Vehicles it remembers</h3><table id="cars"></table></section></div></details>
+ </section>
+ <section class="chat" aria-label="Ask the analyst"><h2>Ask the analyst</h2><div id="log" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form id="f"><input id="q" aria-label="Your question" placeholder="Ask about the day" autocomplete="off" maxlength="300"><button id="go" type="button">Ask</button></form></section>
+</main>
+
+<main id="how" class="view doc" hidden>
+ <h1>A security guard that never stops watching</h1>
+ <p class="lead">A drone sits in a dock and flies over the same property every day. Skywarden watches its video, remembers what it sees, warns you when something looks wrong, and answers questions about the day.</p>
+ <ol class="steps">
+  <li><img src="img/feed.jpg" alt="Night camera view of a sports field from a drone" width="640" height="400"><h2>The drone sends video and position</h2><p>Each video frame is matched with the drone's height, location, heading and battery at that moment.</p></li>
+  <li><img src="img/track.jpg" alt="A teal car and a red car seen from above" width="640" height="400"><h2>It finds people and vehicles</h2><p>Small AI models look at every frame. Each person or car is followed on the ground in metres, so a moving drone doesn't confuse it.</p></li>
+  <li><img src="img/alert.jpg" alt="People on a court at night" width="640" height="400"><h2>Clear rules raise alerts</h2><p>For example: someone in a closed area after 22:00, or a person who stays in one spot for 20 seconds. Plain rules are instant and easy to check.</p></li>
+  <li><img src="img/car.jpg" alt="The teal car driving away later the same day" width="640" height="400"><h2>You ask, it answers with proof</h2><p>Every frame is saved in a searchable record. Answers link to the exact moment, so you can check them yourself.</p></li>
+ </ol>
+ <h2>What was asked, and what was built</h2>
+ <div class="scroll"><table class="big"><thead><tr><th>The brief</th><th>Skywarden</th></tr></thead><tbody>
+  <tr><td>Process simulated telemetry and video frames</td><td>Six patrols, 2,108 frames, with position data five times a second</td></tr>
+  <tr><td>Identify vehicles and people, and log them with context</td><td>Every sighting is stored with its time, place, colour and type</td></tr>
+  <tr><td>Raise alerts from rules you define</td><td>After hours, loitering, returning vehicle, vehicle close to a person, drone too high, low battery, lost signal</td></tr>
+  <tr><td>Index the video frame by frame</td><td>A searchable database with one entry per frame</td></tr>
+  <tr><td>“A blue Ford F150 entered twice today”</td><td>The same teal car was seen at 09:14 and 14:37</td></tr>
+  <tr><td>“Person loitering at midnight”</td><td>Loitering alerts on the sports field from 00:06</td></tr></tbody></table></div>
+ <h2>Which AI does what</h2>
+ <div class="scroll"><table class="big"><tbody>
+  <tr><th>Day camera</th><td>YOLOX, a ready-made open model, finds people, cars and bicycles.</td></tr>
+  <tr><th>Night camera</th><td>A small model trained for this project on 2,134 labelled drone images.</td></tr>
+  <tr><th>Descriptions</th><td>Claude looked at 50 chosen images to describe cars and people, and to double-check alerts.</td></tr>
+  <tr><th>Questions</th><td id="who">A built-in analyst answers from the day's records.</td></tr></tbody></table></div>
+</main>
+
+<main id="results" class="view doc" hidden>
+ <h1>It works, and here is where it doesn't</h1>
+ <dl class="nums"><div><dt>84%</dt><dd>of the people it reports at night really are people</dd></div><div><dt>76%</dt><dd>of the people in view at night are found</dd></div><div><dt>7 of 9</dt><dd>loitering alerts were about a real person</dd></div><div><dt>1.6 s</dt><dd>from first seeing someone to the after-hours alert</dd></div></dl>
+ <p>The night scores use boxes drawn by the dataset's own annotators, on flights the model never trained on: 238 images with 2,452 people. A simple “look for bright spots” method was right only 10% of the time.</p>
+ <h2>The mistake that taught us most</h2>
+ <figure><img src="img/lamps.jpg" alt="Night view of a court with four bright dots in a row beside the trees" width="960" height="600"><figcaption>See the four dots in a row in the trees? The AI reported people loitering at night.</figcaption></figure>
+ <p>They are probably lamps. The picture looked convincing, and only the human labels showed the problem. Now anything warm that never moves is listed as “warm spots to check”, not as a person.</p>
+ <h2>What it can't do yet</h2>
+ <ul class="plain"><li>It plays recorded video. A live drone feed is the next step.</li><li>The daytime clips come from a high fixed camera. The night clips are from a real drone.</li><li>The property, patrol times and GPS positions are made up for this demo.</li><li>In a crowd, a person who leaves the picture and returns is counted as new.</li><li>The alert limits were set on these flights and need testing somewhere else.</li><li>It never identifies people, and that is on purpose.</li></ul>
+ <h2>Where the video comes from</h2><p>Day: <a href="https://github.com/intel-iot-devkit/sample-videos">Intel sample videos</a>. Night: <a href="https://github.com/suojiashun/HIT-UAV-Infrared-Thermal-Dataset">HIT-UAV drone dataset</a> by Suo and colleagues. Both are CC BY 4.0.</p>
+</main>
+<script type="module" src="app.js"></script></body></html>

@@ -1,0 +1,44 @@
+[
+ {
+  "flight": "F1",
+  "frames": 126,
+  "footage_s": 30.2,
+  "wall_s": 19.5,
+  "realtime_factor": 1.54
+ },
+ {
+  "flight": "F2",
+  "frames": 216,
+  "footage_s": 53.9,
+  "wall_s": 36.1,
+  "realtime_factor": 1.49
+ },
+ {
+  "flight": "F3",
+  "frames": 246,
+  "footage_s": 32.8,
+  "wall_s": 7.5,
+  "realtime_factor": 4.39
+ },
+ {
+  "flight": "F4",
+  "frames": 216,
+  "footage_s": 28.8,
+  "wall_s": 7.8,
+  "realtime_factor": 3.67
+ },
+ {
+  "flight": "F5",
+  "frames": 259,
+  "footage_s": 34.5,
+  "wall_s": 8.9,
+  "realtime_factor": 3.86
+ },
+ {
+  "flight": "F6",
+  "frames": 1045,
+  "footage_s": 139.3,
+  "wall_s": 35.5,
+  "realtime_factor": 3.92
+ }
+]

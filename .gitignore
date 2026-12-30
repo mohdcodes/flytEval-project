@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pt
+data/vision/requests/
+.env
+node_modules/
+.vercel/
